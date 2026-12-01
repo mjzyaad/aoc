@@ -18,9 +18,12 @@ int sortByValue(const pair<ll, ll>& a, const pair<ll, ll>& b) {
 int main() {
     while (fin >> n) mp[n]++;
     for (auto x : mp) v.push_back(x);
+
+    //  Part 1
     sort(v.begin(), v.end(), sortByValue);
     cout << v[0].first * v[1].first * v[2].first << endl;
 
+    //  Part 2
     sort(v.rbegin(), v.rend(), sortByValue);
     cout << v[0].first * v[1].first * v[2].first << endl;
 

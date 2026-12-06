@@ -38,16 +38,6 @@ int main() {
     int square_count = 0;
     int square_count2 = 0;
 
-    // for (int square_size = 1; square_size < rows; square_size++) {
-    //     for (int i = 0; i < rows; i++) {
-    //         for (int j = 0; j < cols; j++) {
-    //             if (m[i][j] == '#') {
-    //                 square_count += is_square(i, j, rows, cols, square_size);
-    //             }
-    //         }
-    //     }
-    // }
-
     for (int i = 0; i < rows; i++) {
         for (int j = 0; j < cols; j++) {
             for (int i2 = i; i2 < rows; i2++) {
